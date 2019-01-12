@@ -2,7 +2,7 @@
 
 ## Create VM
 
-az vm create 
+```az vm create 
 --name <name> 
 --resource-group <group name> 
 --image <image-name> 
@@ -10,6 +10,7 @@ az vm create
 --location <location> 
 --admin-username <username>
 --admin-password <password>
+```
 
 ## Get Instance details
 
