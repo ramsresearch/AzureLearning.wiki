@@ -20,6 +20,7 @@
 
 # Azure Service Models and Deployment Models
 
+##### Reference: https://blogs.technet.microsoft.com/yungchou/2010/12/17/cloud-computing-for-it-pros-26-what-is-cloud/
 #### IaaS (Infrastructure as a Service)
 #### PaaS (Platform as a Service)
 #### SaaS (Software as a Service)
