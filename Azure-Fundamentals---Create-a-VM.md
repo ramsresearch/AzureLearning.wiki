@@ -2,7 +2,8 @@
 
 ## Create VM
 
-```az vm create 
+```
+az vm create 
 --name <name> 
 --resource-group <group name> 
 --image <image-name> 
@@ -14,7 +15,8 @@
 
 ## Get Instance details
 
+```
 az vm get-instance-view
 --name <instance-name>
 --resource-group <resource-group-name>
-
+```
