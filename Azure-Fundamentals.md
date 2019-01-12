@@ -2,7 +2,30 @@
 
 ##### Reference: https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/
 
-## Benefits of Azure
+# Benefits of Cloud Computing / Azure
+## Cost Effective
+
+#### No upfront cost.
+#### No need to purchase and manage cost hardware and software
+#### Ability to purchase / reduce resource on demand
+
+## Scalable
+#### Vertical Scaling / Scale-up
+#### Horizontal Scaling / Scale-out
+
+## Elastic
+#### Add more Resources when your service is in demand(sessional)
+
+# Current
+####Infrastructure, software, OS and updates are uptodate and is the responsibility of provider(depends on service) 
+
+# Reliable and Fault tolerant
+
+# Global
+
+# Secure
+
+
 
 #### High Availability
 ##### Using Replication, Distribution, Fail-over
