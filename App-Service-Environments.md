@@ -27,5 +27,9 @@
 - frontend is responsible for HTTP/HTTPS termination and automatic load balancing
 - frontend and workers are automatically added / managed
 
+### Read about Layer Security Architecture
+
+https://docs.microsoft.com/en-gb/azure/app-service/environment/app-service-app-service-environment-layered-security
+
 
 
