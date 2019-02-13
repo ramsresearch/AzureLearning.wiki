@@ -17,7 +17,7 @@
 #### Add more Resources when your service is in demand(sessional)
 
 # Current
-####Infrastructure, software, OS and updates are uptodate and is the responsibility of provider(depends on service) 
+#### Infrastructure, software, OS and updates are uptodate and is the responsibility of provider(depends on service) 
 
 # Reliable and Fault tolerant
 
