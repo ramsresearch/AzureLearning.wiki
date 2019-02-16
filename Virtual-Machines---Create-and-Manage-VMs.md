@@ -83,10 +83,9 @@ Update-AzVm -ResourceGroupName "" -VM $vm
 Start-AzVm -ResoureceGroupName "" -VM $vm.Name
 ```
 
-- **Be careful if you are deallocating the VM as you will loose the Temp Data and your public ip will change if it is NOT static IP**
+- Be careful **if you are deallocating** the VM as you will loose the Temp Data and your public ip will change if it is NOT static IP
 
 ### VM Power States
-
 - Starting, Running, Stopping, Stopped, Deallocating and Deallocated
 
 ### Get VM Status
