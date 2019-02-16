@@ -1,12 +1,12 @@
 ### Create a Windows VM
 - Create Resource Group
+
 ```
-
 New-AzResourceGroup -ResourceGroupName "" -Location ""
-
 ```
 
 - Create a VM
+
 ```
 // this will prompt you to enter credentials
 $cred = Get-Credential
@@ -23,16 +23,16 @@ New-AzVm`
 
 additional parameter(this creates the VM as background task so the powershel prompt returns to you)
 -AsJob 
-
 ```
 
-###Get Public IP of a VM
+### Get Public IP of a VM
+
 ```
 Get-AzPublicIpAddress `
 -ResourceGroupName "" | Select IpAddress
 ```
 
-###Market Images
+### Market Images
 
 - Get Publishiers in a Location
 ```
