@@ -35,8 +35,10 @@ Get-AzPublicIpAddress `
 ### Market Images
 
 - Get Publishiers in a Location
+
 ```
 Get-AzImagePublisher -Location ""
+```
 
 ### List offers from a publisher
 
