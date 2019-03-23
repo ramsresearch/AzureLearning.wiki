@@ -24,3 +24,16 @@
 - Virtual Machines(with IIS)
 - Service Fabric/AKS/Azure Containers (for micro service)
 
+## App Service Plan
+- defines a set of compute resources for a web app to run.
+- one or more apps can be configured to use the same plan.
+- app service plan defines: region, size(small, medium and large), pricing tier (free,standard, etc) and No. of VMs
+
+## Types of Pricing Tiers
+### Free and Shared Compute
+- Resources are shared between apps
+- They cannot scale out
+### Dedicated Compute
+- Basic, Standard, Premium and PremiunV2 runs on dedicated VMs
+-
+
