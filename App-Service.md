@@ -33,7 +33,17 @@
 ### Free and Shared Compute
 - Resources are shared between apps
 - They cannot scale out
+- As the resource is shared with other customers, there is a possibility for noisy neighbour
 ### Dedicated Compute
 - Basic, Standard, Premium and PremiunV2 runs on dedicated VMs
--
+- run on dedicated azure VMs
+- not recommended for production
+### Isolated
+- Runs dedicated VMs on dedicated VNET
+- provides maximum scale-out capabilities
+### Comsumption
+- This is available only for function apps
+- scaling happens dynamically
+
+
 
