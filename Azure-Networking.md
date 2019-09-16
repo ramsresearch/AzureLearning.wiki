@@ -16,4 +16,11 @@ Networking services in Azure provide a variety of networking capabilities
 
 * Azure DNS - DNS using Azure Infrastructure
 * Virtuall WAN
+* Azure Bastion - Configure secure and seemless RDP/SSH to your VMs over SSL
+
+## Virtual Network
+* Azure Virtual Network (VNet) is the fundamental building block for your private network in Azure
+
+* Communicate between Azure resources: You can deploy VMs, and several other types of Azure resources to a virtual network. 
+Comlete Reference: [Virtual network integration for Azure services](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-for-azure-services)
 
