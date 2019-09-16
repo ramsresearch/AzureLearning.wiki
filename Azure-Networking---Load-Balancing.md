@@ -1,4 +1,6 @@
 ## Azure Load Balancing Service Offerings
+* reference: [Load Balancing References](https://docs.microsoft.com/en-us/azure/traffic-manager/traffic-manager-load-balancing-azure?toc=%2fazure%2fnetworking%2ftoc.json)
+
 * Traffic Manager
 * Front Door Service
 * Application Gateway
