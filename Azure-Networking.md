@@ -29,3 +29,27 @@ Comlete Reference: [Virtual network integration for Azure services](https://docs
 * Communication to the Internet : Outbound is by default. Inbound via Public IP OR Load Balancers
 * Commnuication with On-Premises: VPN Gateway andd Express Route
 
+## Application Protection Services
+* DDoS
+* WAF(Web Application Firewall) - With Application Gateway and Front Door services to block SQL Injection, Cros Site Scripting etc
+* Azure Firewall : 
+* NSG(Network Security Group)
+* VNET Service Endpoints : Service endpoints extend your virtual network private address space and the identity of your VNet to the Azure services, over a direct connection
+* Service Endpoints - Traffic from VNET to the service travels through Microsoft backbone
+
+## Application Delivery Services
+* CDN
+* Azure Front Door Service
+* Traffic Manager
+* Load Balancer
+* Application Gateway
+
+## Monitoring Services
+* Network Watcher : toops to monitor, diagnose, view metrics
+* Express Route Monitor
+* Azure Monitor
+* VNET TAP(Terminal Access Point)
+
+
+
+
