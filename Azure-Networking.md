@@ -1,4 +1,5 @@
 
+Reference: [Azure networking](https://docs.microsoft.com/en-us/azure/networking/networking-overview#connect)
 Networking services in Azure provide a variety of networking capabilities
 
 ### Connectivity Services
@@ -23,4 +24,8 @@ Networking services in Azure provide a variety of networking capabilities
 
 * Communicate between Azure resources: You can deploy VMs, and several other types of Azure resources to a virtual network. 
 Comlete Reference: [Virtual network integration for Azure services](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-for-azure-services)
+
+* Communication between each Other: VNET Peering
+* Communication to the Internet : Outbound is by default. Inbound via Public IP OR Load Balancers
+* Commnuication with On-Premises: VPN Gateway andd Express Route
 
