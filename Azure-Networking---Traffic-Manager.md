@@ -3,6 +3,7 @@
 Links:
 
 [Overview](https://docs.microsoft.com/en-us/azure/traffic-manager/)
+
 [How Traffic Manager Works](https://docs.microsoft.com/en-us/azure/traffic-manager/traffic-manager-how-it-works)
 
 
