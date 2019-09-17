@@ -19,4 +19,29 @@ Azure Front Door Service enables you to define, manage, and monitor the global r
 - Supports File Compression
 - Geo Filtering (you may want to restrict access to your web applications by country/region)
 
+## Routing Methods
+
+### Latency
+
+- Traffic is routed to a route with lowest latency (closest set of backends with respect to latency)
+
+## Priority
+
+- Traffic is routed to Primary Route(with high priority)
+- When primary route fails, traffic is sent to the next available backup route
+
+## Weighted
+
+- Every route has a weight assigned
+- Route with higher weight gets more chance to serve
+
+## Session Affinity
+
+- You can configure session affinity for your frontend hosts or domains when you want that subsequent requests from a user are sent to the same backend as long as the user session is still active and the backend instance still reports healthy based on health probes
+
+
+
+
+
+
 
