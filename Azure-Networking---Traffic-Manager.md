@@ -51,9 +51,24 @@
 
 - When yoou have multi region endpoints and want to direct user to the regional endpoint. **Data soverignty, Localized Content are main use cases**
 
+- **Since a region can be mapped only to one endpoint, Traffic Manager returns it regardless of whether the endpoint is healthy or not**
+
+-  Lookup starts at the lowest granularity level (State/Province where it is supported, else at the Country/Region level) and goes all the way up to the highest level, which is **World**
+
+- A geographic region can be mapped only to one endpoint in a Traffic Manager profile when the routing type is Geographic Routing
+
+- **If a user’s region comes under two different endpoints’ geographic mapping, Traffic Manager selects the endpoint with the lowest granularity and does not consider routing requests from that region to the other endpoint**
+
+
+
+
 ### Multivalue
 
 - When Traffic Manager profile can have only IPV4/IPV6 endpoints. **All the endpoints are returned to the client(so multivalue)**
+
+- This method returns multiple healthy endpoint, this enables the caller to do client side retries
+
+
 
 ### Subnet
 
