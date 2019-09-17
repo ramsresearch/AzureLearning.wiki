@@ -34,6 +34,10 @@ Azure provides multiple global and regional services.
 - Front Door supports Path based Routing but Traffic Manager is not
 - Front Door has WAF support but not Traffic Manager
 
+## Choosing a Regional Load Balancer
+
+- Choose Load Balancer to balance traffic beteen VMs or Service endpoints, for all other solutions choose Application Gateway as it has many more supports
+
 
 ## Traffic Manager
 
