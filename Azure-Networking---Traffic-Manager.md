@@ -1,4 +1,5 @@
 ## Azure Traffic Manager
+
 **Azure Traffic Manager is a DNS-based traffic load balancer that distribute traffic to services across global Azure regions**
 
 - Uses DNS to direct requests to the most appropriate service endpoint ased on a **traffic-routing method** and the **health of the endpoint**
@@ -7,7 +8,8 @@
 - Supports External Endpoints
 
 ## Routing Methods
-- Priority: When you want to use Primary endpoint to all traffic and provide backup in case of primary failure
+
+- Priority: When you want to use Primary endpoint to all traffic and provide backup in case of primary failure(there can be more than one backend points. Order is primary, first backup, second backup , etc)
 - Weighted: When you want to distrubute traffic across a set of endpoint either evenly or based on weights
 - Performance: When you want to use multi region endpoints and want to redirect user to the closest endpoint based on LATENCY
 - Geographic: When yoou have multi region endpoints and want to direct user to the regional endpoint. **Data soverignty, Localized Content are main use cases**
