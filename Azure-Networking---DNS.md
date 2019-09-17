@@ -1,5 +1,7 @@
 ### Azure DNS
 
+Reference: https://docs.microsoft.com/en-gb/azure/dns/dns-overview
+
 **Azure DNS is a hosting service for DNS domains that provides name resolution by using Microsoft Azure infrastructure.**
 - NOTE: You can't use Azure DNS to buy a domain name.
 - Reliablity and Performance: Azure DNS are hosted on Azure's global network of DNS name servers. Azure DNS uses **anycast** networking. Each DNS query is answered by the closest available DNS server
