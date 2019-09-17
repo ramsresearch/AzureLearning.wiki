@@ -14,11 +14,11 @@
 - Multivalue: When Traffic Manager profile can have only IPV4/IPV6 endpoints. **All the endpoints are returned to the client(so multivalue)**
 - Subnet: When you want to map sets of users to specific endpoints
 
-### Notes
+## Notes
 
-**Single Traffic Manager profile can use only one Routing method**
-**Routing method can be changed anytime**
-**Routing methods can be combined using nested Traffic Manager Profiles**
+- **Single Traffic Manager profile can use only one Routing method**
+- **Routing method can be changed anytime**
+- **Routing methods can be combined using nested Traffic Manager Profiles**
 
 
 
