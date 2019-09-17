@@ -1,5 +1,12 @@
 ## Azure Traffic Manager
 
+Links:
+
+[Overview](https://docs.microsoft.com/en-us/azure/traffic-manager/)
+[How Traffic Manager Works](https://docs.microsoft.com/en-us/azure/traffic-manager/traffic-manager-how-it-works)
+
+
+
 **Azure Traffic Manager is a DNS-based traffic load balancer that distribute traffic to services across global Azure regions**
 
 - Uses DNS to direct requests to the most appropriate service endpoint ased on a **traffic-routing method** and the **health of the endpoint**
