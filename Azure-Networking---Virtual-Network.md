@@ -47,6 +47,44 @@ Subnets enable you to segment the VNET into one or more sub-networks and allocat
 
 - **Express Route**:Established between your network and Azure, **through an ExpressRoute partner. Connection is PRIVATE. Traffic does not go over the internet**
 
+## Filter Network Traffic
+
+- ** NSG and ASG can contain Inbound and Outbound security rules
+- **Network Virtual Appliances** - A VM that performs a network function, such as a firewall, WAN optimization, or other network function.
+
+## Route Network Traffic
+
+By default traffic is routed between VNETs, On-Premises network and Internet. But you can override it with
+
+- **Route tables**: custom rules with routes for each **Subnet**
+- **Border Gateway Protocol(BGP) Routes**: You can propagate your on-premises BGP routes to your virtual networks.
+
+## Security Groups
+
+- filter network traffic to and from Azure resources
+- **Security Rules** filter network to and from Azure resources.
+
+### Security Rules
+
+- Contains  zero or mores rules
+- Each rules has a **Name, Priority(100 and 4096), Source or Destination, Protocol, Direction, Port Range, Action**
+- **Lower number have higher priority**
+- Once traffic matches a rule, processing stops.
+
+- Source and Destination can be **Any, IP, CIDR block, Service Tag, ASG.
+- use **Private Address of the Resource. Network security groups are processed after Azure translates a public IP address to a private IP address for inbound traffic, and before Azure translates a private IP address to a public IP address for outbound traffic**.
+- You can add **augmented security rule** too.
+- **Protocol** : TCP, UDP, ICMP or Any
+- **Direction**: Inbound, Outbound
+- **Port Range** : 80 or 100000-10005
+- **Action** : Allow or Deny
+
+
+
+
+
+
+
 
 
 
