@@ -81,7 +81,7 @@ By default traffic is routed between VNETs, On-Premises network and Internet. Bu
 
 
 
-
+Reference: https://docs.microsoft.com/en-us/azure/virtual-network/security-overview
 
 
 
