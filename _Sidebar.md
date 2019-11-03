@@ -11,8 +11,8 @@ Azure Introduction
 Azure Basics
 
 1. First
-2. Second
-3. Third
+1. Second
+1. Third
 
 Networks
 
