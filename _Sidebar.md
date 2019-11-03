@@ -10,6 +10,10 @@ Azure Introduction
 
 Azure Basics
 
+1. First
+2. Second
+3. Third
+
 Networks
 
 AZ-300 Preparation
