@@ -5,14 +5,14 @@
 
 ## Advantages 
 
-* Highly Available
-* * Redundancy ensures that your data is safe in the event of transient hardware failures
-* * You can also opt to replicate data across datacenters or geographical regions 
+### Highly Available
+* Redundancy ensures that your data is safe in the event of transient hardware failures
+* You can also opt to replicate data across datacenters or geographical regions 
 
-* Durable
-* Scalable
-* Secure
-* Redundant
+### Durable
+### Scalable
+### Secure
+### Redundant
 
 ## Storage Services
 
