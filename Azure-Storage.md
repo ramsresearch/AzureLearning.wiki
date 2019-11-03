@@ -5,14 +5,20 @@
 
 ## Advantages 
 
-### Highly Available
+### Durable, Highly Available and Reduntant
 * Redundancy ensures that your data is safe in the event of transient hardware failures
-* You can also opt to replicate data across datacenters or geographical regions 
+* You can opt to replicate data across datacenters or geographical regions 
 
-### Durable
 ### Scalable
+Massively scalable
+
 ### Secure
-### Redundant
+* All data written to Azure Storage is encrypted by the service
+* Storage provides you with fine-grained control over accessibility
+
+### Managed Service
+* Microsoft manages hardware maintenance and updates
+
 
 ## Storage Services
 
