@@ -87,3 +87,11 @@
 * hot, cool and archieve tiers
 * LRS, GRS and RA-GRS
 
+## Securing access to storage accts
+
+### Azure AD integration for blob and queue data
+### Azure AD authorization over SMB for files
+### Shared Key for Blob, Queue, Tables and Files
+### Shared Access Signatures(SAS)
+### Anonymous access to Containers and Blobs
+
