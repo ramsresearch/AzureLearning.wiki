@@ -4,7 +4,8 @@
 - PaaS
 - Http based
 - Cross Platform - Windows and Linux
-- Global Scane and high availability
+- Global Scale with high availability
+- Support for Custom Domain and SSL Certificates
 - Service for Hosting Web Apps, Rest APIs and Mobile Backends
 - Multiple Langue support: .NET, Java, PHP, Python, Node.js and Ruby
 - DevOps Optimisation: CI/CD integration with Github, BitBucket, Docker Hub, ACR and Azure DevOps
@@ -12,6 +13,7 @@
 - SLOT Support : Staging and Production environments
 - Many Saas Connectors
 - ISO, SOC and PCI compliant
+
 
 ## Negatives
 - No support for VNET
