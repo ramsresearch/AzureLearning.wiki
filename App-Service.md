@@ -1,28 +1,26 @@
-## App Service
+# App Service
+
+## Why App Service?
 - PaaS
-- enables us to build Web Apps, Rest APIs and mobile backend
-- languages supported : .NET, Java, PHP, Python, Node.js and Ruby
-- supports Windows and Linux machines
-- supports to Githu and Azure DevOps, Docker Hub and other sources
-- Staging and Production environments
+- Http based
+- Cross Platform - Windows and Linux
+- Global Scane and high availability
+- Service for Hosting Web Apps, Rest APIs and Mobile Backends
+- Multiple Langue support: .NET, Java, PHP, Python, Node.js and Ruby
+- DevOps Optimisation: CI/CD integration with Github, BitBucket, Docker Hub, ACR and Azure DevOps
 - Deployments : FTP, local Git, GitHub and Bitbucket
+- Staging and Production environments
+- Many Saas Connectors
+- ISO, SOC and PCI compliant
 
 ## Negatives
 - No support for VNET
 - App service on Linux is not supported in Free/Shared tier.
 - You cannot create Web App for Container in an App Service Plan already hosting non-Linux Web Apps
 
-## Why App Serice
-- language of your choice
-- cross platform
-- Global Scane and high availability
-- Many Saas Connectors
-- Devops support and optimization
-- ISO, SOC and PCI compliant
-
 ## App Service Alternatives
 - Virtual Machines(with IIS)
-- Service Fabric/AKS/Azure Containers (for micro service)
+- Web App for Containers, AKS, Service Fabric and Azure Container Instances
 
 ## App Service Plan
 - defines a set of compute resources for a web app to run.
