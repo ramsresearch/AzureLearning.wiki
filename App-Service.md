@@ -15,8 +15,6 @@
 
 ## Negatives
 - No support for VNET
-- App service on Linux is not supported in Free/Shared tier.
-- You cannot create Web App for Container in an App Service Plan already hosting non-Linux Web Apps
 
 ## App Service Alternatives
 - Virtual Machines(with IIS)
