@@ -9,7 +9,7 @@
 - Multiple Langue support: .NET, Java, PHP, Python, Node.js and Ruby
 - DevOps Optimisation: CI/CD integration with Github, BitBucket, Docker Hub, ACR and Azure DevOps
 - Deployments : FTP, local Git, GitHub and Bitbucket
-- Staging and Production environments
+- SLOT Support : Staging and Production environments
 - Many Saas Connectors
 - ISO, SOC and PCI compliant
 
